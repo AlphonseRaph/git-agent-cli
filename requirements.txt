@@ -1,0 +1,7 @@
+mcp
+langgraph
+langchain-core
+langchain-huggingface
+python-dotenv
+requests
+langchain-openai
